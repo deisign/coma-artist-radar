@@ -1,0 +1,73 @@
+{
+  "issue_date": "2026-11-29",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-11-29T16:11:30Z",
+  "min_score": 30,
+  "total_items": 3,
+  "items": [
+    {
+      "id": 375,
+      "title": "The Phantom Dragsters-The Coming of the Reverberated Beings (Album Review)",
+      "url": "https://www.surfmusicandart.com/2026/11/the-phantom-dragsters.html",
+      "source_name": "Surf Music and Art",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-11-29",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "surf, review",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 163,
+      "title": "The Chesterfield Kings Reissue Their Cover Of Chuck Berry’s Festive Classic “Run Rudolph Run”",
+      "url": "https://www.thepunksite.com/news/the-chesterfield-kings-reissue-their-cover-of-chuck-berrys-festive-classic-run-rudolph-run/",
+      "source_name": "The Punk Site",
+      "signal_type": "reissue",
+      "signal_type_label": "Сигнал перевидання",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "reissue_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Сигнал перевидання · Сигнал джерела",
+      "editorial_angle": "Сигнал перевидання з артистичного поля coma.fm.",
+      "published_at": "2026-11-28",
+      "score": 55,
+      "matched_artists": "Chuck Berry",
+      "matched_tags": "reissue",
+      "matched_genres": ""
+    },
+    {
+      "id": 26,
+      "title": "The Soul-Stirring Tribute to Dolly Parton on the Soul Train Awards",
+      "url": "https://savingcountrymusic.com/the-soul-stirring-tribute-to-dolly-parton-on-the-soul-train-awards/?utm_source=rss&utm_medium=rss&utm_campaign=the-soul-stirring-tribute-to-dolly-parton-on-the-soul-train-awards",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-11-29",
+      "score": 65,
+      "matched_artists": "Dolly Parton",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

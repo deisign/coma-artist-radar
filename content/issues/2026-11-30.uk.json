@@ -1,0 +1,114 @@
+{
+  "issue_date": "2026-11-30",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-11-30T20:10:34Z",
+  "min_score": 30,
+  "total_items": 5,
+  "items": [
+    {
+      "id": 27,
+      "title": "Album Review – Heather Littlefield’s “Wildflowers”",
+      "url": "https://savingcountrymusic.com/album-review-heather-littlefields-wildflowers/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-heather-littlefields-wildflowers",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з артистичного поля coma.fm.",
+      "published_at": "2026-11-30",
+      "score": 80,
+      "matched_artists": "Heather Little",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 26,
+      "title": "Album Review – Eddie 9V’s “Down Here”",
+      "url": "https://savingcountrymusic.com/album-review-eddie-9vs-down-here/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-eddie-9vs-down-here",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-11-30",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 75,
+      "title": "Building My Ultimate Outlaw Country Supergroup Without a Single Member of the Highwaymen",
+      "url": "https://americansongwriter.com/building-my-ultimate-outlaw-country-supergroup-without-a-single-member-of-the-highwaymen/",
+      "source_name": "American Songwriter",
+      "signal_type": "release",
+      "signal_type_label": "Сигнал релізу",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал релізу · Сигнал джерела",
+      "editorial_angle": "Сигнал релізу з артистичного поля coma.fm.",
+      "published_at": "2026-11-30",
+      "score": 55,
+      "matched_artists": "The Highwaymen",
+      "matched_tags": "country, outlaw_country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 1,
+      "title": "BEST OF BLUES: November 2026",
+      "url": "https://nodepression.org/best-of-blues-november-2026/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-11-30",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 2,
+      "title": "As a Producer, Shooter Jennings Finds ‘Diamonds’ for His Father Waylon and Other Musicians",
+      "url": "https://nodepression.org/as-a-producer-shooter-jennings-finds-diamonds-for-his-father-waylon-and-other-musicians/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-11-30",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "issue_date": "2026-12-02",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-02T04:20:02Z",
+  "min_score": 30,
+  "total_items": 9,
+  "items": [
+    {
+      "id": 573,
+      "title": "Review: JJ Cale & Eric Clapton ‘The Road to Escondido’ Enhanced Edition",
+      "url": "https://rockandbluesmuse.com/2026/11/30/review-jj-cale-eric-clapton-the-road-to-escondido-enhanced-edition/",
+      "source_name": "Rock and Blues Muse",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з артистичного поля coma.fm.",
+      "published_at": "2026-11-30",
+      "score": 40,
+      "matched_artists": "Eric Clapton",
+      "matched_tags": "",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 28,
+      "title": "Weary Boys Frontman Talks Band’s Restart and New Album on The Hook",
+      "url": "https://savingcountrymusic.com/weary-boys-frontman-talks-bands-restart-and-new-album-on-the-hook/?utm_source=rss&utm_medium=rss&utm_campaign=weary-boys-frontman-talks-bands-restart-and-new-album-on-the-hook",
+      "source_name": "Saving Country Music",
+      "signal_type": "release",
+      "signal_type_label": "Сигнал релізу",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал релізу · Сигнал джерела",
+      "editorial_angle": "Сигнал релізу з жанрового поля coma.fm.",
+      "published_at": "2026-12-01",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, new_release",
+      "matched_genres": "country"
+    },
+    {
+      "id": 432,
+      "title": "Zach Avery on Chasing the Big Live Sound and Finding His Place in Chicago Blues",
+      "url": "https://www.americanbluesscene.com/2026/12/zach-avery-on-chasing-the-big-live-sound-and-finding-his-place-in-chicago-blues/",
+      "source_name": "American Blues Scene",
+      "signal_type": "scene",
+      "signal_type_label": "Сигнал сцени",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "scene_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал сцени · Сигнал джерела",
+      "editorial_angle": "Сигнал сцени з артистичного поля coma.fm.",
+      "published_at": "2026-12-01",
+      "score": 65,
+      "matched_artists": "Chicago",
+      "matched_tags": "blues, chicago_blues",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 1,
+      "title": "THROUGH THE LENS: ND Photographers’ Favorite Roots Music Concerts of 2026",
+      "url": "https://nodepression.org/through-the-lens-nd-photographers-favorite-roots-music-concerts-of-2026/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-01",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 582,
+      "title": "Progressive surf rock (!) from Sweden",
+      "url": "https://surfguitar101.com/news/story/1852/",
+      "source_name": "Surf Guitar 101",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-01",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "surf, instrumental_surf, grease_and_reverb",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 97,
+      "title": "72 Years Ago Today, We Lost the Country Music Hall of Famer Who Guided Hank Williams to Stardom and Penned Hits for Willie Nelson, Roy Acuff, and Eddy Arnold",
+      "url": "https://americansongwriter.com/72-years-ago-today-we-lost-the-country-music-hall-of-famer-who-guided-hank-williams-to-stardom-and-penned-hits-for-willie-nelson-roy-acuff-and-eddy-arnold/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-01",
+      "score": 55,
+      "matched_artists": "Willie Nelson",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 401,
+      "title": "Pekka Tiilikainen & Beatmakers",
+      "url": "https://www.the-rockabilly-chronicle.com/beatmakers/",
+      "source_name": "The Rockabilly Chronicle",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-01",
+      "score": 55,
+      "matched_artists": "",
+      "matched_tags": "rockabilly, grease_and_reverb",
+      "matched_genres": "rockabilly"
+    },
+    {
+      "id": 572,
+      "title": "Samantha Fish Earns Third Grammy Nomination For ‘Paper Doll Live’",
+      "url": "https://rockandbluesmuse.com/2026/12/01/samantha-fish-earns-third-grammy-nomination-for-paper-doll-live/",
+      "source_name": "Rock and Blues Muse",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-01",
+      "score": 40,
+      "matched_artists": "Samantha Fish",
+      "matched_tags": "",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 26,
+      "title": "Jackalope Jamboree Reveals Big 2027 Lineup",
+      "url": "https://savingcountrymusic.com/jackalope-jamboree-reveals-big-2027-lineup/?utm_source=rss&utm_medium=rss&utm_campaign=jackalope-jamboree-reveals-big-2027-lineup",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-02",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "issue_date": "2026-12-04",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-04T15:52:35Z",
+  "min_score": 30,
+  "total_items": 5,
+  "items": [
+    {
+      "id": 2,
+      "title": "ALBUM REVIEW: Rhiannon Giddens Takes Us on a Journey With 'Hope Is the Thing with Feathers'",
+      "url": "https://nodepression.org/album-review-rhiannon-giddens-takes-us-on-a-journey-with-hope-is-the-thing-with-feathers/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-04",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 26,
+      "title": "Album Review – Wynonna’s “The Hard Truth”",
+      "url": "https://savingcountrymusic.com/album-review-wynonnas-the-hard-truth/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-wynonnas-the-hard-truth",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-04",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 74,
+      "title": "Drake’s Most-Played Song of 2026 Was a 41-Year-Old Outlaw Country Classic by Willie Nelson, Johnny Cash, Waylon Jennings, and Kris Kristofferson",
+      "url": "https://americansongwriter.com/drakes-most-played-song-of-2026-was-a-41-year-old-outlaw-country-classic-by-willie-nelson-johnny-cash-waylon-jennings-and-kris-kristofferson/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-04",
+      "score": 100,
+      "matched_artists": "Willie Nelson, Johnny Cash",
+      "matched_tags": "country, outlaw_country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 1,
+      "title": "BONUS TRACKS: FreshGrass + Sierragrass, New Hurray for the Riff Raff and Felice Brothers, and More Roots Music News",
+      "url": "https://nodepression.org/bonus-tracks-freshgrass-sierragrass-new-hurray-for-the-riff-raff-and-felice-brothers-and-more-roots-music-news/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-04",
+      "score": 75,
+      "matched_artists": "Hurray For The Riff Raff",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 27,
+      "title": "2026 Saving Country Music Song of the Year Nominees",
+      "url": "https://savingcountrymusic.com/2026-saving-country-music-song-of-the-year-nominees/?utm_source=rss&utm_medium=rss&utm_campaign=2026-saving-country-music-song-of-the-year-nominees",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-03",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

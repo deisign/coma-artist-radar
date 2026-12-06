@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:20:04Z",
+  "generated_at": "2026-12-06T16:20:14Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -7704,6 +7704,42 @@
       "item_id": 587,
       "first_issue_date": "2026-12-05",
       "last_issue_date": "2026-12-05"
+    },
+    {
+      "url": "https://nodepression.org/the-reading-room-2026-music-books-for-which-to-be-thankful/",
+      "normalised_url": "https://nodepression.org/the-reading-room-2026-music-books-for-which-to-be-thankful",
+      "title": "THE READING ROOM: 2026 Music Books For Which to be Thankful",
+      "source_name": "No Depression",
+      "item_id": 5,
+      "first_issue_date": "2026-12-06",
+      "last_issue_date": "2026-12-06"
+    },
+    {
+      "url": "https://nodepression.org/vote-for-your-favorite-roots-music-albums-of-2026-in-nds-reader-poll/",
+      "normalised_url": "https://nodepression.org/vote-for-your-favorite-roots-music-albums-of-2026-in-nds-reader-poll",
+      "title": "Vote for Your Favorite Roots Music Albums of 2026 in ND's Reader Poll",
+      "source_name": "No Depression",
+      "item_id": 7,
+      "first_issue_date": "2026-12-06",
+      "last_issue_date": "2026-12-06"
+    },
+    {
+      "url": "https://savingcountrymusic.com/album-review-whitey-morgan-and-the-78s-hell-on-the-highway/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-whitey-morgan-and-the-78s-hell-on-the-highway",
+      "normalised_url": "https://savingcountrymusic.com/album-review-whitey-morgan-and-the-78s-hell-on-the-highway",
+      "title": "Album Review – Whitey Morgan and the 78’s – “Hell on the Highway”",
+      "source_name": "Saving Country Music",
+      "item_id": 27,
+      "first_issue_date": "2026-12-06",
+      "last_issue_date": "2026-12-06"
+    },
+    {
+      "url": "https://savingcountrymusic.com/katrina-cain-ruby-dice-featured-on-the-latest-episode-of-the-hook/?utm_source=rss&utm_medium=rss&utm_campaign=katrina-cain-ruby-dice-featured-on-the-latest-episode-of-the-hook",
+      "normalised_url": "https://savingcountrymusic.com/katrina-cain-ruby-dice-featured-on-the-latest-episode-of-the-hook",
+      "title": "Katrina Cain, Ruby Dice Featured on the Latest Episode of The Hook",
+      "source_name": "Saving Country Music",
+      "item_id": 26,
+      "first_issue_date": "2026-12-06",
+      "last_issue_date": "2026-12-06"
     }
   ]
 }

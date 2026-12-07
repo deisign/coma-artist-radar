@@ -1,0 +1,130 @@
+{
+  "issue_date": "2026-12-07",
+  "lang": "en",
+  "draft": false,
+  "generated_at": "2026-12-07T20:43:32Z",
+  "min_score": 30,
+  "total_items": 6,
+  "items": [
+    {
+      "id": 551,
+      "title": "Shudder To Think to release new album, share \"The Whole\"",
+      "url": "https://www.punknews.org/article/89661/shudder-to-think-to-release-new-album-share-the-whole",
+      "source_name": "Punknews.org",
+      "signal_type": "release",
+      "signal_type_label": "Release signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Release signal · Source signal",
+      "editorial_angle": "Release signal from the coma.fm artist field.",
+      "published_at": "2026-12-07",
+      "score": 55,
+      "matched_artists": "Shudder To Think, The Who",
+      "matched_tags": "new_release",
+      "matched_genres": ""
+    },
+    {
+      "id": 1,
+      "title": "FRESH TRACK: Bobby Charles - \"The Jealous Kind\"",
+      "url": "https://nodepression.org/fresh-track-bobby-charles-the-jealous-kind/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-07",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 2,
+      "title": "The 2026 No Depression Guide to Holiday Music That Doesn’t Suck",
+      "url": "https://nodepression.org/the-2026-no-depression-guide-to-holiday-music-that-doesnt-suck/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-07",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 94,
+      "title": "Willie Nelson, 93, Gives Country Music Fans a Collective Heart Attack With an Innocent Instagram Post: “Don’t Scare Me Like That”",
+      "url": "https://americansongwriter.com/willie-nelson-93-gives-country-music-fans-a-collective-heart-attack-with-an-innocent-instagram-post-dont-scare-me-like-that/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm artist field.",
+      "published_at": "2026-12-07",
+      "score": 55,
+      "matched_artists": "Willie Nelson",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 26,
+      "title": "The 2026 Saving Country Music Christmas Playlist",
+      "url": "https://savingcountrymusic.com/the-2026-saving-country-music-christmas-playlist/?utm_source=rss&utm_medium=rss&utm_campaign=the-2026-saving-country-music-christmas-playlist",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-07",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 27,
+      "title": "“Satin Sheets” Singer, Grand Ole Opry Legend Jeanne Pruett Dies",
+      "url": "https://savingcountrymusic.com/satin-sheets-singer-grand-ole-opry-legend-jeanne-pruett-dies/?utm_source=rss&utm_medium=rss&utm_campaign=satin-sheets-singer-grand-ole-opry-legend-jeanne-pruett-dies",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-07",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

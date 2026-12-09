@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:29:53Z",
+  "generated_at": "2026-12-09T22:20:37Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -7857,6 +7857,33 @@
       "item_id": 365,
       "first_issue_date": "2026-12-08",
       "last_issue_date": "2026-12-08"
+    },
+    {
+      "url": "https://nodepression.org/in-the-deep-end-with-isobel-campbell/",
+      "normalised_url": "https://nodepression.org/in-the-deep-end-with-isobel-campbell",
+      "title": "In The Deep End With Isobel Campbell",
+      "source_name": "No Depression",
+      "item_id": 14,
+      "first_issue_date": "2026-12-09",
+      "last_issue_date": "2026-12-09"
+    },
+    {
+      "url": "https://rockandbluesmuse.com/2026/12/08/lynyrd-skynyrd-and-foreigner-announce-double-trouble-double-vision-tour/",
+      "normalised_url": "https://rockandbluesmuse.com/2026/12/08/lynyrd-skynyrd-and-foreigner-announce-double-trouble-double-vision-tour",
+      "title": "Lynyrd Skynyrd and Foreigner Co-Headline Double Trouble Double Vision Tour",
+      "source_name": "Rock and Blues Muse",
+      "item_id": 571,
+      "first_issue_date": "2026-12-09",
+      "last_issue_date": "2026-12-09"
+    },
+    {
+      "url": "https://savingcountrymusic.com/an-honest-review-of-alan-jackson-the-last-show-tv-special/?utm_source=rss&utm_medium=rss&utm_campaign=an-honest-review-of-alan-jackson-the-last-show-tv-special",
+      "normalised_url": "https://savingcountrymusic.com/an-honest-review-of-alan-jackson-the-last-show-tv-special",
+      "title": "An Honest Review of  “Alan Jackson: The Last Show” TV Special",
+      "source_name": "Saving Country Music",
+      "item_id": 26,
+      "first_issue_date": "2026-12-09",
+      "last_issue_date": "2026-12-09"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:20:37Z",
+  "generated_at": "2026-12-11T00:01:00Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -7884,6 +7884,51 @@
       "item_id": 26,
       "first_issue_date": "2026-12-09",
       "last_issue_date": "2026-12-09"
+    },
+    {
+      "url": "https://americansongwriter.com/30-years-ago-today-country-music-lost-the-singing-sheriff-who-helped-launch-willie-nelsons-songwriting-career/",
+      "normalised_url": "https://americansongwriter.com/30-years-ago-today-country-music-lost-the-singing-sheriff-who-helped-launch-willie-nelsons-songwriting-career",
+      "title": "30 Years Ago Today, Country Music Lost the “Singing Sheriff” Who Helped Launch Willie Nelson’s Songwriting Career",
+      "source_name": "American Songwriter",
+      "item_id": 78,
+      "first_issue_date": "2026-12-10",
+      "last_issue_date": "2026-12-10"
+    },
+    {
+      "url": "https://nodepression.org/colors-changing-hue-don-mclean-and-the-enduring-power-of-vincent/",
+      "normalised_url": "https://nodepression.org/colors-changing-hue-don-mclean-and-the-enduring-power-of-vincent",
+      "title": "Colors Changing Hue: Don McLean and the Enduring Power of 'Vincent'",
+      "source_name": "No Depression",
+      "item_id": 1,
+      "first_issue_date": "2026-12-10",
+      "last_issue_date": "2026-12-10"
+    },
+    {
+      "url": "https://nodepression.org/rainy-day-parade-the-kissed-a-girl-girl-part-2/",
+      "normalised_url": "https://nodepression.org/rainy-day-parade-the-kissed-a-girl-girl-part-2",
+      "title": "Rainy Day Parade: The \"Kissed a Girl\" Girl (Part 2)",
+      "source_name": "No Depression",
+      "item_id": 2,
+      "first_issue_date": "2026-12-10",
+      "last_issue_date": "2026-12-10"
+    },
+    {
+      "url": "https://savingcountrymusic.com/country-artists-plan-new-acoustic-tours-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=country-artists-plan-new-acoustic-tours-for-2027",
+      "normalised_url": "https://savingcountrymusic.com/country-artists-plan-new-acoustic-tours-for-2027",
+      "title": "Country Artists Plan New Acoustic Tours for 2027",
+      "source_name": "Saving Country Music",
+      "item_id": 17,
+      "first_issue_date": "2026-12-10",
+      "last_issue_date": "2026-12-10"
+    },
+    {
+      "url": "https://savingcountrymusic.com/new-york-times-beclowns-itself-with-terrible-neotraditionalist-take/?utm_source=rss&utm_medium=rss&utm_campaign=new-york-times-beclowns-itself-with-terrible-neotraditionalist-take",
+      "normalised_url": "https://savingcountrymusic.com/new-york-times-beclowns-itself-with-terrible-neotraditionalist-take",
+      "title": "‘New York Times’ Beclowns Itself with Terrible Neotraditionalist Take",
+      "source_name": "Saving Country Music",
+      "item_id": 16,
+      "first_issue_date": "2026-12-10",
+      "last_issue_date": "2026-12-10"
     }
   ]
 }

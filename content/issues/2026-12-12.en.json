@@ -1,0 +1,177 @@
+{
+  "issue_date": "2026-12-12",
+  "lang": "en",
+  "draft": false,
+  "generated_at": "2026-12-12T00:26:17Z",
+  "min_score": 30,
+  "total_items": 8,
+  "items": [
+    {
+      "id": 1,
+      "title": "ALBUM REVIEW: Willow Avalon Raises a Smoking 'Pink Pocket Pistol' With a Forked Tongue",
+      "url": "https://nodepression.org/album-review-willow-avalon-raises-a-smoking-pink-pocket-pistol-with-a-forked-tongue/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm genre field.",
+      "published_at": "2026-12-11",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 16,
+      "title": "Album Review – Waylon Jennings – “Diamonds”",
+      "url": "https://savingcountrymusic.com/album-review-waylon-jennings-diamonds/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-waylon-jennings-diamonds",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm genre field.",
+      "published_at": "2026-12-11",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 465,
+      "title": "Roadhouse Album Review: “The Montreux Years” spotlights previously unheard B.B. King concert performances. They’re splendid.",
+      "url": "https://bluesroadhouse.com/2026/12/10/roadhouse-album-review-the-montreux-years-spotlights-previously-unheard-b-b-king-concert-performances-theyre-splendid/",
+      "source_name": "Blues Roadhouse",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm artist field.",
+      "published_at": "2026-12-11",
+      "score": 40,
+      "matched_artists": "B.B. King",
+      "matched_tags": "review",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 365,
+      "title": "November 2026 Review Roundup",
+      "url": "https://www.surfmusicandart.com/2026/12/november-2026-review-roundup.html",
+      "source_name": "Surf Music and Art",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm genre field.",
+      "published_at": "2026-12-11",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "surf",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 2,
+      "title": "BONUS TRACKS: Miles Davis Archives at the New York Public Library, Bronwyn Reissue, and More Roots Music News",
+      "url": "https://nodepression.org/bonus-tracks-miles-davis-archives-at-the-new-york-public-library-bronwyn-reissue-and-more-roots-music-news/",
+      "source_name": "No Depression",
+      "signal_type": "reissue",
+      "signal_type_label": "Reissue signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "reissue_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Reissue signal · Source signal",
+      "editorial_angle": "Reissue signal from the coma.fm artist field.",
+      "published_at": "2026-12-11",
+      "score": 100,
+      "matched_artists": "Miles Davis, Library",
+      "matched_tags": "country, alt_country, reissue",
+      "matched_genres": ""
+    },
+    {
+      "id": 425,
+      "title": "Q&A Minnesota-based country blues guitarist, Tom Feldmann: A Journey into the Roots of Delta Blues and Acoustic Guitar",
+      "url": "http://blues.gr/xn/detail/1982923:BlogPost:503747",
+      "source_name": "Blues.Gr",
+      "signal_type": "interview",
+      "signal_type_label": "Interview signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "interview_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Interview signal · Source signal",
+      "editorial_angle": "Interview signal from the coma.fm genre field.",
+      "published_at": "2026-12-11",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "blues, delta_blues",
+      "matched_genres": "blues, country"
+    },
+    {
+      "id": 31,
+      "title": "2026 Saving Country Music Album of the Year Nominees",
+      "url": "https://savingcountrymusic.com/2026-saving-country-music-album-of-the-year-nominees/?utm_source=rss&utm_medium=rss&utm_campaign=2026-saving-country-music-album-of-the-year-nominees",
+      "source_name": "Saving Country Music",
+      "signal_type": "release",
+      "signal_type_label": "Release signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Release signal · Source signal",
+      "editorial_angle": "Release signal from the coma.fm genre field.",
+      "published_at": "2026-12-01",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 68,
+      "title": "Born 100 Years Ago Today in Alabama, the Blues Trailblazer Behind Two of Elvis Presley and Janis Joplin’s Most Iconic Songs",
+      "url": "https://americansongwriter.com/born-100-years-ago-today-in-alabama-the-blues-trailblazer-behind-two-of-elvis-presley-and-janis-joplins-most-iconic-songs/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm artist field.",
+      "published_at": "2026-12-11",
+      "score": 80,
+      "matched_artists": "Elvis Presley, Janis Joplin",
+      "matched_tags": "",
+      "matched_genres": "blues"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:26:17Z",
+  "generated_at": "2026-12-13T22:47:34Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -8001,6 +8001,42 @@
       "item_id": 365,
       "first_issue_date": "2026-12-12",
       "last_issue_date": "2026-12-12"
+    },
+    {
+      "url": "https://nodepression.org/album-review-william-mathenys-material-witness-makes-peace-with-life-on-the-misfit-fringe/",
+      "normalised_url": "https://nodepression.org/album-review-william-mathenys-material-witness-makes-peace-with-life-on-the-misfit-fringe",
+      "title": "ALBUM REVIEW: William Matheny’s 'Material Witness' Makes Peace With Life on the Misfit Fringe",
+      "source_name": "No Depression",
+      "item_id": 5,
+      "first_issue_date": "2026-12-13",
+      "last_issue_date": "2026-12-13"
+    },
+    {
+      "url": "https://savingcountrymusic.com/bri-bagwell-emily-nenni-grace-latest-episode-of-the-hook/?utm_source=rss&utm_medium=rss&utm_campaign=bri-bagwell-emily-nenni-grace-latest-episode-of-the-hook",
+      "normalised_url": "https://savingcountrymusic.com/bri-bagwell-emily-nenni-grace-latest-episode-of-the-hook",
+      "title": "Bri Bagwell, Emily Nenni Grace Latest Episode of The Hook",
+      "source_name": "Saving Country Music",
+      "item_id": 16,
+      "first_issue_date": "2026-12-13",
+      "last_issue_date": "2026-12-13"
+    },
+    {
+      "url": "https://savingcountrymusic.com/the-day-that-don-mclean-died/?utm_source=rss&utm_medium=rss&utm_campaign=the-day-that-don-mclean-died",
+      "normalised_url": "https://savingcountrymusic.com/the-day-that-don-mclean-died",
+      "title": "The Day That Don McLean Died",
+      "source_name": "Saving Country Music",
+      "item_id": 17,
+      "first_issue_date": "2026-12-13",
+      "last_issue_date": "2026-12-13"
+    },
+    {
+      "url": "https://www.americanadaily.com/2026/12/bella-white-river.html",
+      "normalised_url": "https://www.americanadaily.com/2026/12/bella-white-river.html",
+      "title": "Bella White - River",
+      "source_name": "Americana Daily",
+      "item_id": 397,
+      "first_issue_date": "2026-12-13",
+      "last_issue_date": "2026-12-13"
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "issue_date": "2026-12-13",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-13T22:47:34Z",
+  "min_score": 30,
+  "total_items": 4,
+  "items": [
+    {
+      "id": 5,
+      "title": "ALBUM REVIEW: William Matheny’s 'Material Witness' Makes Peace With Life on the Misfit Fringe",
+      "url": "https://nodepression.org/album-review-william-mathenys-material-witness-makes-peace-with-life-on-the-misfit-fringe/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-10",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 16,
+      "title": "Bri Bagwell, Emily Nenni Grace Latest Episode of The Hook",
+      "url": "https://savingcountrymusic.com/bri-bagwell-emily-nenni-grace-latest-episode-of-the-hook/?utm_source=rss&utm_medium=rss&utm_campaign=bri-bagwell-emily-nenni-grace-latest-episode-of-the-hook",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-13",
+      "score": 65,
+      "matched_artists": "Emily Nenni",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 17,
+      "title": "The Day That Don McLean Died",
+      "url": "https://savingcountrymusic.com/the-day-that-don-mclean-died/?utm_source=rss&utm_medium=rss&utm_campaign=the-day-that-don-mclean-died",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-12",
+      "score": 50,
+      "matched_artists": "Don McLean",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 397,
+      "title": "Bella White - River",
+      "url": "https://www.americanadaily.com/2026/12/bella-white-river.html",
+      "source_name": "Americana Daily",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-12",
+      "score": 40,
+      "matched_artists": "Bella White",
+      "matched_tags": "",
+      "matched_genres": "country"
+    }
+  ]
+}

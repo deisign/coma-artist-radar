@@ -1,0 +1,173 @@
+{
+  "issue_date": "2026-12-15",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-15T03:31:23Z",
+  "min_score": 30,
+  "total_items": 8,
+  "items": [
+    {
+      "id": 365,
+      "title": "Secret Agent-Covert Classics (Album Review)",
+      "url": "https://www.surfmusicandart.com/2026/12/secret-agent-covert-classics-album.html",
+      "source_name": "Surf Music and Art",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з артистичного поля coma.fm.",
+      "published_at": "2026-12-14",
+      "score": 65,
+      "matched_artists": "Secret Agent",
+      "matched_tags": "surf, review",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 17,
+      "title": "Album Review – Ben Jarrell’s “Tennessee Turnaround”",
+      "url": "https://savingcountrymusic.com/album-review-ben-jarrells-tennessee-turnaround/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-ben-jarrells-tennessee-turnaround",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-14",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 1,
+      "title": "FRESH TRACK: Dolly Parton and Molly Tuttle, Alison Brown, Sierra Hull, Missy Raines, and Becky Buller - \"Bound to Ride\"",
+      "url": "https://nodepression.org/fresh-track-dolly-parton-and-molly-tuttle-alison-brown-sierra-hull-missy-raines-and-becky-buller-bound-to-ride/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-14",
+      "score": 100,
+      "matched_artists": "Dolly Parton, Molly Tuttle, Becky Buller, Sierra Hull",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 2,
+      "title": "FOUNDERS KEEPERS: Old Man, I'm a Lot Like You Were",
+      "url": "https://nodepression.org/founders-keepers-old-man-im-a-lot-like-you-were/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-14",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 571,
+      "title": "Announcing the 2026 SurfGuitar101 MP3 Compilation!",
+      "url": "https://surfguitar101.com/news/story/1854/",
+      "source_name": "Surf Guitar 101",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-13",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "surf, instrumental_surf, grease_and_reverb",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 79,
+      "title": "15 Years Ago Today, We Said Goodbye to the “Queen Mother of Country Music” Who Was Told She’d Never Sing Again Before Scoring Her Only No. 1 Hit",
+      "url": "https://americansongwriter.com/15-years-ago-today-we-said-goodbye-to-the-queen-mother-of-country-music-who-was-told-shed-never-sing-again-before-scoring-her-only-no-1-hit/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-14",
+      "score": 55,
+      "matched_artists": "Queen",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 85,
+      "title": "I Went Back and Revisited the Golden Age of Outlaw Country—These 4 Songs Define the Movement",
+      "url": "https://americansongwriter.com/i-went-back-and-revisited-the-golden-age-of-outlaw-country-these-4-songs-define-the-movement/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-14",
+      "score": 40,
+      "matched_artists": "",
+      "matched_tags": "country, outlaw_country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 16,
+      "title": "How a Country Song Inspired Lee Majors TV Series “The Fall Guy”",
+      "url": "https://savingcountrymusic.com/how-a-country-song-inspired-lee-majors-tv-series-the-fall-guy/?utm_source=rss&utm_medium=rss&utm_campaign=how-a-country-song-inspired-lee-majors-tv-series-the-fall-guy",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-14",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

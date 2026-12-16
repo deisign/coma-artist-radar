@@ -1,0 +1,132 @@
+{
+  "issue_date": "2026-12-16",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-16T02:55:38Z",
+  "min_score": 30,
+  "total_items": 6,
+  "items": [
+    {
+      "id": 2,
+      "title": "ALBUM REVIEW: Humbird’s ‘Morning When It Comes’ Offers Calm Amid the Chaos",
+      "url": "https://nodepression.org/album-review-humbirds-morning-when-it-comes-offers-calm-amid-the-chaos/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-15",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 3,
+      "title": "ALBUM REVIEW: Son Volt Returns to Fine Form on 'Sound Signal Serenades'",
+      "url": "https://nodepression.org/album-review-son-volt-returns-to-fine-form-on-sound-signal-serenades/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-15",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 27,
+      "title": "Album Review – Ashley Monroe’s “Dear Nashville”",
+      "url": "https://savingcountrymusic.com/album-review-ashley-monroes-dear-nashville/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-ashley-monroes-dear-nashville",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-15",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 582,
+      "title": "Duncan Tucano with Surfer Joe – New Surf-Spy Take on The Beach Boys",
+      "url": "https://surfguitar101.com/news/story/1855/",
+      "source_name": "Surf Guitar 101",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-15",
+      "score": 90,
+      "matched_artists": "The Beach Boys, Surfer Joe",
+      "matched_tags": "surf, instrumental_surf, grease_and_reverb",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 105,
+      "title": "The Best Country Music of 2026",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-country-music-of-2026",
+      "source_name": "Bandcamp Daily",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-15",
+      "score": 45,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 26,
+      "title": "I Don’t Want the Grand Ole Opry Partnering with Austin City Limits",
+      "url": "https://savingcountrymusic.com/i-dont-want-the-grand-ole-opry-partnering-with-austin-city-limits/?utm_source=rss&utm_medium=rss&utm_campaign=i-dont-want-the-grand-ole-opry-partnering-with-austin-city-limits",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-15",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

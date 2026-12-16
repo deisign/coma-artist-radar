@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:31:23Z",
+  "generated_at": "2026-12-16T02:55:38Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -8109,6 +8109,60 @@
       "item_id": 365,
       "first_issue_date": "2026-12-15",
       "last_issue_date": "2026-12-15"
+    },
+    {
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-country-music-of-2026",
+      "normalised_url": "https://daily.bandcamp.com/best-of-2026/the-best-country-music-of-2026",
+      "title": "The Best Country Music of 2026",
+      "source_name": "Bandcamp Daily",
+      "item_id": 105,
+      "first_issue_date": "2026-12-16",
+      "last_issue_date": "2026-12-16"
+    },
+    {
+      "url": "https://nodepression.org/album-review-humbirds-morning-when-it-comes-offers-calm-amid-the-chaos/",
+      "normalised_url": "https://nodepression.org/album-review-humbirds-morning-when-it-comes-offers-calm-amid-the-chaos",
+      "title": "ALBUM REVIEW: Humbird’s ‘Morning When It Comes’ Offers Calm Amid the Chaos",
+      "source_name": "No Depression",
+      "item_id": 2,
+      "first_issue_date": "2026-12-16",
+      "last_issue_date": "2026-12-16"
+    },
+    {
+      "url": "https://nodepression.org/album-review-son-volt-returns-to-fine-form-on-sound-signal-serenades/",
+      "normalised_url": "https://nodepression.org/album-review-son-volt-returns-to-fine-form-on-sound-signal-serenades",
+      "title": "ALBUM REVIEW: Son Volt Returns to Fine Form on 'Sound Signal Serenades'",
+      "source_name": "No Depression",
+      "item_id": 3,
+      "first_issue_date": "2026-12-16",
+      "last_issue_date": "2026-12-16"
+    },
+    {
+      "url": "https://savingcountrymusic.com/album-review-ashley-monroes-dear-nashville/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-ashley-monroes-dear-nashville",
+      "normalised_url": "https://savingcountrymusic.com/album-review-ashley-monroes-dear-nashville",
+      "title": "Album Review – Ashley Monroe’s “Dear Nashville”",
+      "source_name": "Saving Country Music",
+      "item_id": 27,
+      "first_issue_date": "2026-12-16",
+      "last_issue_date": "2026-12-16"
+    },
+    {
+      "url": "https://savingcountrymusic.com/i-dont-want-the-grand-ole-opry-partnering-with-austin-city-limits/?utm_source=rss&utm_medium=rss&utm_campaign=i-dont-want-the-grand-ole-opry-partnering-with-austin-city-limits",
+      "normalised_url": "https://savingcountrymusic.com/i-dont-want-the-grand-ole-opry-partnering-with-austin-city-limits",
+      "title": "I Don’t Want the Grand Ole Opry Partnering with Austin City Limits",
+      "source_name": "Saving Country Music",
+      "item_id": 26,
+      "first_issue_date": "2026-12-16",
+      "last_issue_date": "2026-12-16"
+    },
+    {
+      "url": "https://surfguitar101.com/news/story/1855/",
+      "normalised_url": "https://surfguitar101.com/news/story/1855",
+      "title": "Duncan Tucano with Surfer Joe – New Surf-Spy Take on The Beach Boys",
+      "source_name": "Surf Guitar 101",
+      "item_id": 582,
+      "first_issue_date": "2026-12-16",
+      "last_issue_date": "2026-12-16"
     }
   ]
 }

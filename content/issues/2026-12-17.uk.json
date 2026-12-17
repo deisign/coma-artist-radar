@@ -1,0 +1,134 @@
+{
+  "issue_date": "2026-12-17",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-17T14:15:11Z",
+  "min_score": 30,
+  "total_items": 6,
+  "items": [
+    {
+      "id": 2,
+      "title": "ALBUM REVIEW: Past, Present and Future Collide on Neil Young’s ‘Second Song’",
+      "url": "https://nodepression.org/album-review-past-present-and-future-collide-on-neil-youngs-second-song/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з артистичного поля coma.fm.",
+      "published_at": "2026-12-16",
+      "score": 90,
+      "matched_artists": "Neil Young",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 587,
+      "title": "Album Review: Benny Turner – My Brother’s Blues: From Texas to Chicago",
+      "url": "https://www.thebluesmagazine.com/benny-turner-my-brothers-blues-from-texas-to-chicago/",
+      "source_name": "The Blues Magazine",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з артистичного поля coma.fm.",
+      "published_at": "2026-12-16",
+      "score": 40,
+      "matched_artists": "Chicago",
+      "matched_tags": "review",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 443,
+      "title": "Q&A with Seven Seas Orchestra, brings the soul of early jazz, with swing manouche, gospel, calypso, and blues",
+      "url": "http://blues.gr/xn/detail/1982923:BlogPost:503546",
+      "source_name": "Blues.Gr",
+      "signal_type": "interview",
+      "signal_type_label": "Сигнал інтерв’ю",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "interview_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг жанру · Сигнал інтерв’ю · Сигнал джерела",
+      "editorial_angle": "Сигнал інтерв’ю з артистичного поля coma.fm.",
+      "published_at": "2026-12-13",
+      "score": 35,
+      "matched_artists": "Orchestra",
+      "matched_tags": "",
+      "matched_genres": "jazz, blues"
+    },
+    {
+      "id": 1,
+      "title": "CRITICS' POLL: No Depression's Editors, Photographers, and Writers' Favorite Albums of 2026",
+      "url": "https://nodepression.org/critics-poll-no-depressions-editors-photographers-and-writers-favorite-albums-of-2026/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-16",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 85,
+      "title": "13 Years Ago Today, We Lost the Country Music Hall of Famer Who Roomed With Hank Williams and Hired Willie Nelson To Play an Instrument He’d Never Played Before",
+      "url": "https://americansongwriter.com/3-years-ago-today-we-lost-the-country-music-hall-of-famer-who-roomed-with-hank-williams-and-hired-willie-nelson-to-play-an-instrument-hed-never-played-before/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-17",
+      "score": 55,
+      "matched_artists": "Willie Nelson",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 26,
+      "title": "The Worst New “Country” Songs for 2026",
+      "url": "https://savingcountrymusic.com/the-worst-new-country-songs-for-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-worst-new-country-songs-for-2026",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-16",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

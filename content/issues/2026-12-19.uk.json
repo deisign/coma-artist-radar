@@ -1,0 +1,90 @@
+{
+  "issue_date": "2026-12-19",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-19T13:09:26Z",
+  "min_score": 30,
+  "total_items": 4,
+  "items": [
+    {
+      "id": 2,
+      "title": "ALBUM REVIEW: On 'Win Win,' Fenne Lily Is Hooky, Equanimous, and Vulnerable",
+      "url": "https://nodepression.org/album-review-on-win-win-fenne-lily-is-hooky-equanimous-and-vulnerable/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-18",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 3,
+      "title": "ALBUM REVIEW: Mary Bragg Tells the Truth on ‘Secrets to Strangers’",
+      "url": "https://nodepression.org/album-review-mary-bragg-tells-the-truth-on-secrets-to-strangers/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-18",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 26,
+      "title": "The Biggest Country Music News Stories of 2026",
+      "url": "https://savingcountrymusic.com/the-biggest-country-music-news-stories-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-biggest-country-music-news-stories-of-2026",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-18",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 487,
+      "title": "Luke Bryan’s Crash My Playa 2027 Adds Jordan Davis for a Cancun “Buy Dirt” Reunion!",
+      "url": "https://countrymusicmagazine.com/2026/12/18/luke-bryans-crash-my-playa-2027-adds-jordan-davis-for-a-cancun-buy-dirt-reunion/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-18",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "issue_date": "2026-12-20",
+  "lang": "en",
+  "draft": false,
+  "generated_at": "2026-12-20T13:14:31Z",
+  "min_score": 30,
+  "total_items": 3,
+  "items": [
+    {
+      "id": 66,
+      "title": "46 Years Ago Today, Dolly Parton Made Her Big-Screen Debut in the Movie That Inspired Her First No. 1 Pop Hit",
+      "url": "https://americansongwriter.com/46-years-ago-today-dolly-parton-made-her-big-screen-debut-in-the-movie-that-inspired-her-first-no-1-pop-hit/",
+      "source_name": "American Songwriter",
+      "signal_type": "release",
+      "signal_type_label": "Release signal",
+      "field_evidence": [
+        "artist_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Release signal · Source signal",
+      "editorial_angle": "Release signal from the coma.fm artist field.",
+      "published_at": "2026-12-20",
+      "score": 30,
+      "matched_artists": "Dolly Parton",
+      "matched_tags": "",
+      "matched_genres": ""
+    },
+    {
+      "id": 64,
+      "title": "Born 104 Years Ago Today in Australia, the World War II Veteran Behind a Country Classic Recorded by Johnny Cash and Taken to No. 1 by Hank Snow",
+      "url": "https://americansongwriter.com/born-104-years-ago-today-in-australia-the-world-war-ii-veteran-behind-a-country-classic-recorded-by-johnny-cash-and-taken-to-no-1-by-hank-snow/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm artist field.",
+      "published_at": "2026-12-20",
+      "score": 50,
+      "matched_artists": "Johnny Cash",
+      "matched_tags": "",
+      "matched_genres": "country"
+    },
+    {
+      "id": 11,
+      "title": "Landmark Moments Mark the Latest Episode of The Hook",
+      "url": "https://savingcountrymusic.com/landmark-moments-mark-the-latest-episode-of-the-hook/?utm_source=rss&utm_medium=rss&utm_campaign=landmark-moments-mark-the-latest-episode-of-the-hook",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-19",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

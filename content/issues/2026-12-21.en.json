@@ -1,0 +1,154 @@
+{
+  "issue_date": "2026-12-21",
+  "lang": "en",
+  "draft": false,
+  "generated_at": "2026-12-21T16:50:06Z",
+  "min_score": 30,
+  "total_items": 7,
+  "items": [
+    {
+      "id": 376,
+      "title": "Kioea-Live (Album Review)",
+      "url": "https://www.surfmusicandart.com/2026/12/kioea-live-album-review.html",
+      "source_name": "Surf Music and Art",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm artist field.",
+      "published_at": "2026-12-20",
+      "score": 65,
+      "matched_artists": "Kioea",
+      "matched_tags": "surf, review",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 585,
+      "title": "Album Review: Benny Turner – My Brother’s Blues: From Texas to Chicago",
+      "url": "https://thebluesmagazine.com/benny-turner-my-brothers-blues-from-texas-to-chicago/",
+      "source_name": "The Blues Magazine",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm artist field.",
+      "published_at": "2026-12-16",
+      "score": 40,
+      "matched_artists": "Chicago",
+      "matched_tags": "review",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 26,
+      "title": "Charley Crockett Confirms New Album, Move to Montana, Divorce",
+      "url": "https://savingcountrymusic.com/charley-crockett-confirms-new-album-move-to-montana-divorce/?utm_source=rss&utm_medium=rss&utm_campaign=charley-crockett-confirms-new-album-move-to-montana-divorce",
+      "source_name": "Saving Country Music",
+      "signal_type": "release",
+      "signal_type_label": "Release signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Release signal · Source signal",
+      "editorial_angle": "Release signal from the coma.fm genre field.",
+      "published_at": "2026-12-21",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, new_release",
+      "matched_genres": "country"
+    },
+    {
+      "id": 27,
+      "title": "Dolly Parton Paid Proper Tribute in Austin",
+      "url": "https://savingcountrymusic.com/dolly-parton-paid-proper-tribute-in-austin/?utm_source=rss&utm_medium=rss&utm_campaign=dolly-parton-paid-proper-tribute-in-austin",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm artist field.",
+      "published_at": "2026-12-20",
+      "score": 65,
+      "matched_artists": "Dolly Parton",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 1,
+      "title": "Our Best Albums of the Year: Reader Poll Results",
+      "url": "https://nodepression.org/our-best-albums-of-the-year-reader-poll-results/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-21",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 2,
+      "title": "CROWDFUNDING RADAR: Sufian & Plush Rebel, Murial Anderson & Phil Keaggy, and Gryphon",
+      "url": "https://nodepression.org/crowdfunding-radar-sufian-plush-rebel-murial-anderson-phil-keaggy-and-gryphon/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-21",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 103,
+      "title": "Born 76 Years Ago Today in New York, the Country Songwriter Who Played Guitar for Charlie Rich and Penned Songs for Randy Travis and Faith Hill",
+      "url": "https://americansongwriter.com/born-76-years-ago-today-in-new-york-the-country-songwriter-who-played-guitar-for-charlie-rich-and-penned-songs-for-randy-travis-and-faith-hill/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm artist field.",
+      "published_at": "2026-12-20",
+      "score": 45,
+      "matched_artists": "Charlie Rich, Randy Travis, Faith Hill",
+      "matched_tags": "",
+      "matched_genres": "country"
+    }
+  ]
+}

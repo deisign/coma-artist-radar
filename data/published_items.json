@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:50:06Z",
+  "generated_at": "2026-12-22T14:57:17Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -8388,6 +8388,33 @@
       "item_id": 376,
       "first_issue_date": "2026-12-21",
       "last_issue_date": "2026-12-21"
+    },
+    {
+      "url": "https://nodepression.org/bonus-tracks-freshgrass-festival-returns-sierragrass-lineup-and-year-end-roots-music-news/",
+      "normalised_url": "https://nodepression.org/bonus-tracks-freshgrass-festival-returns-sierragrass-lineup-and-year-end-roots-music-news",
+      "title": "BONUS TRACKS: FreshGrass Festival Returns, Sierragrass Lineup, and Year-End Roots Music News",
+      "source_name": "No Depression",
+      "item_id": 3,
+      "first_issue_date": "2026-12-22",
+      "last_issue_date": "2026-12-22"
+    },
+    {
+      "url": "https://nodepression.org/joe-pernices-sunny-i-was-wrong-is-a-solo-record-that-leans-on-community/",
+      "normalised_url": "https://nodepression.org/joe-pernices-sunny-i-was-wrong-is-a-solo-record-that-leans-on-community",
+      "title": "Joe Pernice’s ‘Sunny, I Was Wrong’ Is a Solo Record That Leans on Community",
+      "source_name": "No Depression",
+      "item_id": 10,
+      "first_issue_date": "2026-12-22",
+      "last_issue_date": "2026-12-22"
+    },
+    {
+      "url": "https://savingcountrymusic.com/the-saving-country-music-2026-album-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-saving-country-music-2026-album-of-the-year",
+      "normalised_url": "https://savingcountrymusic.com/the-saving-country-music-2026-album-of-the-year",
+      "title": "The Saving Country Music 2026 Album of the Year",
+      "source_name": "Saving Country Music",
+      "item_id": 26,
+      "first_issue_date": "2026-12-22",
+      "last_issue_date": "2026-12-22"
     }
   ]
 }

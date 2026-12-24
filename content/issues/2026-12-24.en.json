@@ -1,0 +1,132 @@
+{
+  "issue_date": "2026-12-24",
+  "lang": "en",
+  "draft": false,
+  "generated_at": "2026-12-24T14:49:14Z",
+  "min_score": 30,
+  "total_items": 6,
+  "items": [
+    {
+      "id": 1,
+      "title": "ALBUM REVIEW: Cory Branan Finds Humor in the Wreckage on 'You'll Live'",
+      "url": "https://nodepression.org/album-review-cory-branan-finds-humor-in-the-wreckage-on-youll-live/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm artist field.",
+      "published_at": "2026-12-23",
+      "score": 90,
+      "matched_artists": "Cory Branan",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 2,
+      "title": "ALBUM REVIEW: Don Williams’ 'Epilogue' Reads Like the Rest of the Book",
+      "url": "https://nodepression.org/album-review-don-williams-epilogue-reads-like-the-rest-of-the-book/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm genre field.",
+      "published_at": "2026-12-23",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 91,
+      "title": "76 Years Ago Today, a Country Music Hall of Famer Scored His First No. 1 With a Song Willie Nelson Took Back to the Top 26 Years Later",
+      "url": "https://americansongwriter.com/76-years-ago-today-a-country-music-hall-of-famer-scored-his-first-no-1-with-a-song-willie-nelson-took-back-to-the-top-26-years-later/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm artist field.",
+      "published_at": "2026-12-23",
+      "score": 55,
+      "matched_artists": "Willie Nelson",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 488,
+      "title": "Gavin Adcock’s Honky Tonk Opens Dec. 30 on Nashville’s Lower Broadway—Honoring a Country Music Icon!",
+      "url": "https://countrymusicmagazine.com/2026/12/23/gavin-adcocks-honky-tonk-opens-dec-30-on-nashvilles-lower-broadway-honoring-a-country-music-icon/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-23",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, honky_tonk",
+      "matched_genres": "country"
+    },
+    {
+      "id": 26,
+      "title": "Gavin Adcock Now Forever Yoked As The Man Who Erased Ernest Tubb",
+      "url": "https://savingcountrymusic.com/gavin-adcock-now-forever-yoked-as-the-man-who-erased-ernest-tubb/?utm_source=rss&utm_medium=rss&utm_campaign=gavin-adcock-now-forever-yoked-as-the-man-who-erased-ernest-tubb",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-23",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 27,
+      "title": "The Saving Country Music 2026 Song of the Year",
+      "url": "https://savingcountrymusic.com/the-saving-country-music-2026-song-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-saving-country-music-2026-song-of-the-year",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-23",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

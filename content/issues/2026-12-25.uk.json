@@ -1,0 +1,71 @@
+{
+  "issue_date": "2026-12-25",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-25T14:42:37Z",
+  "min_score": 30,
+  "total_items": 3,
+  "items": [
+    {
+      "id": 26,
+      "title": "Album Review – Cory Kosel’s “Dispatch From The Edge of Town”",
+      "url": "https://savingcountrymusic.com/album-review-cory-kosels-dispatch-from-the-edge-of-town/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-cory-kosels-dispatch-from-the-edge-of-town",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-24",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 1,
+      "title": "BEST OF BLUES: December 2026",
+      "url": "https://nodepression.org/best-of-blues-december-2026/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-24",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 31,
+      "title": "Chasen Wayne Talks Pain and Process of Pursuing Music Independently",
+      "url": "https://savingcountrymusic.com/chasen-wayne-talks-pain-and-process-of-pursuing-music-independently/?utm_source=rss&utm_medium=rss&utm_campaign=chasen-wayne-talks-pain-and-process-of-pursuing-music-independently",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-22",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:49:14Z",
+  "generated_at": "2026-12-25T14:42:37Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -8541,6 +8541,33 @@
       "item_id": 27,
       "first_issue_date": "2026-12-24",
       "last_issue_date": "2026-12-24"
+    },
+    {
+      "url": "https://nodepression.org/best-of-blues-december-2026/",
+      "normalised_url": "https://nodepression.org/best-of-blues-december-2026",
+      "title": "BEST OF BLUES: December 2026",
+      "source_name": "No Depression",
+      "item_id": 1,
+      "first_issue_date": "2026-12-25",
+      "last_issue_date": "2026-12-25"
+    },
+    {
+      "url": "https://savingcountrymusic.com/album-review-cory-kosels-dispatch-from-the-edge-of-town/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-cory-kosels-dispatch-from-the-edge-of-town",
+      "normalised_url": "https://savingcountrymusic.com/album-review-cory-kosels-dispatch-from-the-edge-of-town",
+      "title": "Album Review – Cory Kosel’s “Dispatch From The Edge of Town”",
+      "source_name": "Saving Country Music",
+      "item_id": 26,
+      "first_issue_date": "2026-12-25",
+      "last_issue_date": "2026-12-25"
+    },
+    {
+      "url": "https://savingcountrymusic.com/chasen-wayne-talks-pain-and-process-of-pursuing-music-independently/?utm_source=rss&utm_medium=rss&utm_campaign=chasen-wayne-talks-pain-and-process-of-pursuing-music-independently",
+      "normalised_url": "https://savingcountrymusic.com/chasen-wayne-talks-pain-and-process-of-pursuing-music-independently",
+      "title": "Chasen Wayne Talks Pain and Process of Pursuing Music Independently",
+      "source_name": "Saving Country Music",
+      "item_id": 31,
+      "first_issue_date": "2026-12-25",
+      "last_issue_date": "2026-12-25"
     }
   ]
 }

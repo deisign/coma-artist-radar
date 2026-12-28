@@ -1,0 +1,131 @@
+{
+  "issue_date": "2026-12-28",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-28T17:41:53Z",
+  "min_score": 30,
+  "total_items": 6,
+  "items": [
+    {
+      "id": 26,
+      "title": "Album Review – Cash Muretta’s “Hopeful Soul”",
+      "url": "https://savingcountrymusic.com/album-review-cash-murettas-hopeful-soul/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-cash-murettas-hopeful-soul",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-28",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 487,
+      "title": "Brooks & Dunn Are “Finishing Up” Their First All-New Album in Nearly 20 Years—and Ringing In 2027 on New Year’s Rockin’ Eve!",
+      "url": "https://countrymusicmagazine.com/2026/12/28/brooks-dunn-are-finishing-up-their-first-all-new-album-in-nearly-20-years-and-ringing-in-2027-on-new-years-rockin-eve/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "release",
+      "signal_type_label": "Сигнал релізу",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал релізу · Сигнал джерела",
+      "editorial_angle": "Сигнал релізу з жанрового поля coma.fm.",
+      "published_at": "2026-12-28",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, new_release",
+      "matched_genres": "country"
+    },
+    {
+      "id": 103,
+      "title": "Remember When B.B. King and Eric Clapton Released an Album Together?",
+      "url": "https://americansongwriter.com/remember-when-b-b-king-and-eric-clapton-released-an-album-together/",
+      "source_name": "American Songwriter",
+      "signal_type": "release",
+      "signal_type_label": "Сигнал релізу",
+      "field_evidence": [
+        "artist_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Сигнал релізу · Сигнал джерела",
+      "editorial_angle": "Сигнал релізу з артистичного поля coma.fm.",
+      "published_at": "2026-12-27",
+      "score": 45,
+      "matched_artists": "Eric Clapton, B.B. King",
+      "matched_tags": "",
+      "matched_genres": ""
+    },
+    {
+      "id": 1,
+      "title": "Tom Petty and The Heartbreakers’ Radiant Warmth and Sonic Influence Still Resonate 50 Years Later",
+      "url": "https://nodepression.org/tom-petty-and-the-heartbreakers-radiant-warmth-and-sonic-influence-still-resonate-50-years-later/",
+      "source_name": "No Depression",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-28",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 83,
+      "title": "50 Years Ago Today, Emmylou Harris Released the Cover That Inspired Willie Nelson and Merle Haggard to Record a No. 1 Country Classic",
+      "url": "https://americansongwriter.com/50-years-ago-today-emmylou-harris-released-the-cover-that-inspired-willie-nelson-and-merle-haggard-to-record-a-no-1-country-classic/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-28",
+      "score": 60,
+      "matched_artists": "Emmylou Harris, Willie Nelson",
+      "matched_tags": "",
+      "matched_genres": "country"
+    },
+    {
+      "id": 27,
+      "title": "Inspiring Performances Crown The Latest Episode of The Hook",
+      "url": "https://savingcountrymusic.com/inspiring-performances-crown-the-latest-episode-of-the-hook/?utm_source=rss&utm_medium=rss&utm_campaign=inspiring-performances-crown-the-latest-episode-of-the-hook",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-27",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

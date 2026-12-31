@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:45:42Z",
+  "generated_at": "2026-12-31T15:15:57Z",
   "posts": [
     {
       "issue_date": "2026-06-17",
@@ -1740,6 +1740,16 @@
       "message_id": 4364,
       "chars": 1024,
       "item_count": 7
+    },
+    {
+      "issue_date": "2026-12-31",
+      "lang": "uk",
+      "issue_url": "https://radar.coma.fm/uk/issues/2026-12-31.html",
+      "posted_at": "2026-12-31T15:15:57Z",
+      "chat_id": "@radiocoma",
+      "message_id": 4365,
+      "chars": 1205,
+      "item_count": 8
     }
   ]
 }

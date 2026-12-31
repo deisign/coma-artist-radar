@@ -1,0 +1,174 @@
+{
+  "issue_date": "2026-12-31",
+  "lang": "uk",
+  "draft": false,
+  "generated_at": "2026-12-31T15:15:30Z",
+  "min_score": 30,
+  "total_items": 8,
+  "items": [
+    {
+      "id": 2,
+      "title": "ALBUM REVIEW: RJ Chesney Delivers Grace, Grit, and Quiet Truth on 'A Southern Man'",
+      "url": "https://nodepression.org/album-review-rj-chesney-delivers-grace-grit-and-quiet-truth-on-a-southern-man/",
+      "source_name": "No Depression",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-30",
+      "score": 75,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country, review",
+      "matched_genres": ""
+    },
+    {
+      "id": 26,
+      "title": "Album Review – Trey Pendley’s “Signs Of Life”",
+      "url": "https://savingcountrymusic.com/album-review-trey-pendleys-signs-of-life/?utm_source=rss&utm_medium=rss&utm_campaign=album-review-trey-pendleys-signs-of-life",
+      "source_name": "Saving Country Music",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з жанрового поля coma.fm.",
+      "published_at": "2026-12-30",
+      "score": 50,
+      "matched_artists": "",
+      "matched_tags": "country, review",
+      "matched_genres": "country"
+    },
+    {
+      "id": 220,
+      "title": "Ialdalbaoth/The Whole of The Law-Redux/2026 Compilation Album Review",
+      "url": "https://occultblackmetalzine.blogspot.com/2026/12/ialdalbaoththe-whole-of-law-redux2026.html",
+      "source_name": "Occult Black Metal Zine",
+      "signal_type": "review",
+      "signal_type_label": "Сигнал рецензії",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Сигнал рецензії · Сигнал джерела",
+      "editorial_angle": "Сигнал рецензії з артистичного поля coma.fm.",
+      "published_at": "2026-12-30",
+      "score": 40,
+      "matched_artists": "The Who",
+      "matched_tags": "review",
+      "matched_genres": ""
+    },
+    {
+      "id": 94,
+      "title": "Why Neither Bob Dylan nor Johnny Cash Needed a Second Take on “Girl From The North Country”",
+      "url": "https://americansongwriter.com/why-neither-bob-dylan-nor-johnny-cash-needed-a-second-take-on-girl-from-the-north-country/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-30",
+      "score": 65,
+      "matched_artists": "Johnny Cash, Bob Dylan",
+      "matched_tags": "",
+      "matched_genres": "country"
+    },
+    {
+      "id": 489,
+      "title": "Lukas Nelson Is Engaged! Willie Nelson’s Son Shares His Sweet Golf-Course Proposal Story on His Christmas Birthday",
+      "url": "https://countrymusicmagazine.com/2026/12/29/lukas-nelson-is-engaged-willie-nelsons-son-shares-his-sweet-golf-course-proposal-story-on-his-christmas-birthday/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-29",
+      "score": 65,
+      "matched_artists": "Willie Nelson",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 77,
+      "title": "Elton John’s Longtime Songwriting Partner Takes Aim at Modern Country Music: “Write Another Song About Tequila”",
+      "url": "https://americansongwriter.com/elton-johns-longtime-songwriting-partner-takes-aim-at-modern-country-music-write-another-song-about-tequila/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг артиста · Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з артистичного поля coma.fm.",
+      "published_at": "2026-12-31",
+      "score": 55,
+      "matched_artists": "Elton John",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 31,
+      "title": "The 2026 Saving Country Music Songwriter of the Year",
+      "url": "https://savingcountrymusic.com/the-2026-saving-country-music-songwriter-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-2026-saving-country-music-songwriter-of-the-year",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-26",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 487,
+      "title": "Lainey Wilson Drops a Sparkly Gold Countdown—and Fans Think New Music Is Coming Right Before She Headlines Times Square!",
+      "url": "https://countrymusicmagazine.com/2026/12/30/lainey-wilson-drops-a-sparkly-gold-countdown-and-fans-think-new-music-is-coming-right-before-she-headlines-times-square/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Сигнал радара",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Збіг тегу · Збіг жанру · Сигнал джерела",
+      "editorial_angle": "Сигнал радара з жанрового поля coma.fm.",
+      "published_at": "2026-12-30",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

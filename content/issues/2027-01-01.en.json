@@ -1,0 +1,171 @@
+{
+  "issue_date": "2027-01-01",
+  "lang": "en",
+  "draft": false,
+  "generated_at": "2027-01-01T15:47:00Z",
+  "min_score": 30,
+  "total_items": 8,
+  "items": [
+    {
+      "id": 376,
+      "title": "The Tremolo Beer Gut - Ask Not What The Tremolo Beer Gut Can Do for You … (Vinyl Album Review)",
+      "url": "https://www.surfmusicandart.com/2027/01/the-tremolo-beer-gut-review.html",
+      "source_name": "Surf Music and Art",
+      "signal_type": "review",
+      "signal_type_label": "Review signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "review_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Review signal · Source signal",
+      "editorial_angle": "Review signal from the coma.fm artist field.",
+      "published_at": "2027-01-01",
+      "score": 65,
+      "matched_artists": "The Tremolo Beer Gut",
+      "matched_tags": "surf, review",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 1,
+      "title": "Lambchop Strips Away Effects for Evocative LP 'Punching the Clown' and Sibling EP 'Demoed'",
+      "url": "https://nodepression.org/lambchop-strips-away-effects-for-evocative-lp-punching-the-clown-and-sibling-ep-demoed/",
+      "source_name": "No Depression",
+      "signal_type": "release",
+      "signal_type_label": "Release signal",
+      "field_evidence": [
+        "tag_match",
+        "release_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Release signal · Source signal",
+      "editorial_angle": "Release signal from the coma.fm genre field.",
+      "published_at": "2026-12-31",
+      "score": 60,
+      "matched_artists": "",
+      "matched_tags": "country, alt_country",
+      "matched_genres": ""
+    },
+    {
+      "id": 86,
+      "title": "Born 96 Years Ago Today in the Lone Star State, the Piano Prodigy Who Helped Turn Her Younger Brother Into an Outlaw Country Legend",
+      "url": "https://americansongwriter.com/born-96-years-ago-today-in-the-lone-star-state-the-piano-prodigy-who-helped-turn-her-younger-brother-into-an-outlaw-country-legend/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2027-01-01",
+      "score": 40,
+      "matched_artists": "",
+      "matched_tags": "country, outlaw_country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 96,
+      "title": "Blake Shelton Brings a Little Oklahoma Honky-Tonk to Nashville’s Big Bash to Ring in 2027",
+      "url": "https://americansongwriter.com/blake-shelton-brings-a-little-oklahoma-honky-tonk-to-nashvilles-big-bash-to-ring-in-2027/",
+      "source_name": "American Songwriter",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2027-01-01",
+      "score": 40,
+      "matched_artists": "",
+      "matched_tags": "country, honky_tonk",
+      "matched_genres": ""
+    },
+    {
+      "id": 26,
+      "title": "In Memoriam: Country Music Greats Lost in 2026",
+      "url": "https://savingcountrymusic.com/in-memoriam-country-music-greats-lost-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=in-memoriam-country-music-greats-lost-in-2026",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2027-01-01",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 27,
+      "title": "The 2026 Saving Country Music Essential Albums List",
+      "url": "https://savingcountrymusic.com/the-2026-saving-country-music-essential-albums-list/?utm_source=rss&utm_medium=rss&utm_campaign=the-2026-saving-country-music-essential-albums-list",
+      "source_name": "Saving Country Music",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-31",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 487,
+      "title": "Luke Bryan Walks His Niece Kris Down the Aisle in Turks and Caicos—and Admits He Was “a Mess”!",
+      "url": "https://countrymusicmagazine.com/2026/12/31/luke-bryan-walks-his-niece-kris-down-the-aisle-in-turks-and-caicos-and-admits-he-was-a-mess/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-31",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 488,
+      "title": "Lainey Wilson Brings the Holiday Spirit to East Nashville—Helping Provide 160,000 Meals With Whataburger!",
+      "url": "https://countrymusicmagazine.com/2026/12/31/lainey-wilson-brings-the-holiday-spirit-to-east-nashville-helping-provide-160000-meals-with-whataburger/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-31",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

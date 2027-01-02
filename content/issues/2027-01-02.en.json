@@ -1,0 +1,93 @@
+{
+  "issue_date": "2027-01-02",
+  "lang": "en",
+  "draft": false,
+  "generated_at": "2027-01-02T14:25:58Z",
+  "min_score": 30,
+  "total_items": 4,
+  "items": [
+    {
+      "id": 442,
+      "title": "Q&A with Japanese Bassist Yoshimi Hirata: A Distinctive Presence on the Contemporary Chicago Blues Scene",
+      "url": "http://blues.gr/xn/detail/1982923:BlogPost:503988",
+      "source_name": "Blues.Gr",
+      "signal_type": "interview",
+      "signal_type_label": "Interview signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "interview_signal",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Interview signal · Source signal",
+      "editorial_angle": "Interview signal from the coma.fm artist field.",
+      "published_at": "2027-01-02",
+      "score": 75,
+      "matched_artists": "Chicago",
+      "matched_tags": "blues, chicago_blues",
+      "matched_genres": "blues"
+    },
+    {
+      "id": 582,
+      "title": "Colorado Instrumental Fanzine - Issue #8 and Little Kahuna 7\"",
+      "url": "https://surfguitar101.com/news/story/1857/",
+      "source_name": "Surf Guitar 101",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "artist_match",
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Artist match · Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm artist field.",
+      "published_at": "2027-01-01",
+      "score": 90,
+      "matched_artists": "Little Kahuna",
+      "matched_tags": "surf, instrumental_surf, grease_and_reverb",
+      "matched_genres": "surf"
+    },
+    {
+      "id": 487,
+      "title": "Keith Urban Lets His Guitar Do the Talking at Ole Red—Ringing In 2027 With Two Fan-Favorite Hits and a Promise of More New Music!",
+      "url": "https://countrymusicmagazine.com/2027/01/01/keith-urban-lets-his-guitar-do-the-talking-at-ole-red-ringing-in-2027-with-two-fan-favorite-hits-and-a-promise-of-more-new-music/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2027-01-01",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    },
+    {
+      "id": 492,
+      "title": "Baby Bryan Is on the Way! Zach Bryan and Wife Samantha Are Expecting Their First Child",
+      "url": "https://countrymusicmagazine.com/2026/12/30/baby-bryan-is-on-the-way-zach-bryan-and-wife-samantha-are-expecting-their-first-child/",
+      "source_name": "Country Music Magazine",
+      "signal_type": "signal",
+      "signal_type_label": "Radar signal",
+      "field_evidence": [
+        "tag_match",
+        "genre_match",
+        "source_signal"
+      ],
+      "field_evidence_label": "Tag match · Genre match · Source signal",
+      "editorial_angle": "Radar signal from the coma.fm genre field.",
+      "published_at": "2026-12-30",
+      "score": 35,
+      "matched_artists": "",
+      "matched_tags": "country",
+      "matched_genres": "country"
+    }
+  ]
+}

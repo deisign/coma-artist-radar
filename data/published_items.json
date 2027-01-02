@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:47:00Z",
+  "generated_at": "2027-01-02T14:25:58Z",
   "items": [
     {
       "url": "http://www.the-rockabilly-chronicle.com/hank-edwards/",
@@ -8829,6 +8829,42 @@
       "item_id": 376,
       "first_issue_date": "2027-01-01",
       "last_issue_date": "2027-01-01"
+    },
+    {
+      "url": "http://blues.gr/xn/detail/1982923:BlogPost:503988",
+      "normalised_url": "http://blues.gr/xn/detail/1982923:BlogPost:503988",
+      "title": "Q&A with Japanese Bassist Yoshimi Hirata: A Distinctive Presence on the Contemporary Chicago Blues Scene",
+      "source_name": "Blues.Gr",
+      "item_id": 442,
+      "first_issue_date": "2027-01-02",
+      "last_issue_date": "2027-01-02"
+    },
+    {
+      "url": "https://countrymusicmagazine.com/2026/12/30/baby-bryan-is-on-the-way-zach-bryan-and-wife-samantha-are-expecting-their-first-child/",
+      "normalised_url": "https://countrymusicmagazine.com/2026/12/30/baby-bryan-is-on-the-way-zach-bryan-and-wife-samantha-are-expecting-their-first-child",
+      "title": "Baby Bryan Is on the Way! Zach Bryan and Wife Samantha Are Expecting Their First Child",
+      "source_name": "Country Music Magazine",
+      "item_id": 492,
+      "first_issue_date": "2027-01-02",
+      "last_issue_date": "2027-01-02"
+    },
+    {
+      "url": "https://countrymusicmagazine.com/2027/01/01/keith-urban-lets-his-guitar-do-the-talking-at-ole-red-ringing-in-2027-with-two-fan-favorite-hits-and-a-promise-of-more-new-music/",
+      "normalised_url": "https://countrymusicmagazine.com/2027/01/01/keith-urban-lets-his-guitar-do-the-talking-at-ole-red-ringing-in-2027-with-two-fan-favorite-hits-and-a-promise-of-more-new-music",
+      "title": "Keith Urban Lets His Guitar Do the Talking at Ole Red—Ringing In 2027 With Two Fan-Favorite Hits and a Promise of More New Music!",
+      "source_name": "Country Music Magazine",
+      "item_id": 487,
+      "first_issue_date": "2027-01-02",
+      "last_issue_date": "2027-01-02"
+    },
+    {
+      "url": "https://surfguitar101.com/news/story/1857/",
+      "normalised_url": "https://surfguitar101.com/news/story/1857",
+      "title": "Colorado Instrumental Fanzine - Issue #8 and Little Kahuna 7\"",
+      "source_name": "Surf Guitar 101",
+      "item_id": 582,
+      "first_issue_date": "2027-01-02",
+      "last_issue_date": "2027-01-02"
     }
   ]
 }
